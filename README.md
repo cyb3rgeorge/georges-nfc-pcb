@@ -4,6 +4,12 @@ i originally wanted it to include my username "cyb3rgeorge" and other references
 
 tap -> blinks -> url sent -> YAY!
 
+bill of materials:\
+i thought that white looked sick in the JCLPCB preview with its sleek sci-fi look (the fan favourite in the spaceflight circle) but upon seeing the price, the only thing that's sick is your stomach\
+green (cheapest): $18.14\
+blue (originally intended): $45.73\
+white: $45.73
+
 ![Front](screenshots/3dFront.png)
 ![Back](screenshots/3dBack.png)
 ![Schematic](screenshots/schematic.png)
